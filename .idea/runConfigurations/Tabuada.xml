@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Tabuada" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="Tabuada" />
+    <module name="tabuada-menu" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
